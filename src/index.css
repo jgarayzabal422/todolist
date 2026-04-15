@@ -1,0 +1,56 @@
+:root {
+  color-scheme: light dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+body.light {
+  background-color: #f5f2ec;
+  color: #2f2620;
+
+  --bg-app: #f5f2ec;
+  --bg-surface: #ffffff;
+  --bg-input: #ffffff;
+  --bg-button: #b07b4d;
+  --button-text: #ffffff;
+  --bg-column: #f7e8cf;
+  --bg-card: #ffffff;
+  --bg-calendar: #fff7e8;
+  --bg-day: #fffdf7;
+  --bg-day-over: #ffe6a7;
+  --bg-task: #e8f4dc;
+  --bg-danger-soft: #f8d7da;
+  --text: #2f2620;
+  --text-title: #5a3e2b;
+  --text-muted: #7a6c62;
+  --border-color: #d9c9b8;
+}
+
+body.dark {
+  background-color: #111315;
+  color: #f5f5f5;
+
+  --bg-app: #111315;
+  --bg-surface: #1d2227;
+  --bg-input: #191e23;
+  --bg-button: #d39a62;
+  --button-text: #1f1510;
+  --bg-column: #1a2026;
+  --bg-card: #232b34;
+  --bg-calendar: #1a2026;
+  --bg-day: #171c22;
+  --bg-day-over: #6a5426;
+  --bg-task: #2f3a2f;
+  --bg-danger-soft: #4a2b2f;
+  --text: #f5f5f5;
+  --text-title: #f2d3b0;
+  --text-muted: #c2b4a8;
+  --border-color: #38424d;
+}

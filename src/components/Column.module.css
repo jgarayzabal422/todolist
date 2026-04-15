@@ -1,0 +1,15 @@
+.column {
+  background: var(--bg-column);
+  color: var(--text);
+  padding: 15px;
+  border-radius: 12px;
+  width: 250px;
+  min-height: 300px;
+  border: 1px solid var(--border-color);
+}
+
+.title {
+  margin-top: 0;
+  text-transform: capitalize;
+  color: var(--text-title);
+}

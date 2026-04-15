@@ -1,0 +1,45 @@
+.calendar {
+  margin-top: 30px;
+  padding: 20px;
+  background: var(--bg-calendar);
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+}
+
+.title {
+  margin: 0 0 12px;
+  color: var(--text-title);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.day {
+  min-height: 80px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-day);
+  border-radius: 8px;
+  padding: 6px;
+  color: var(--text);
+}
+
+.dayOver {
+  background: var(--bg-day-over);
+}
+
+.task {
+  background: var(--bg-task);
+  margin-top: 6px;
+  padding: 5px;
+  border-radius: 6px;
+  font-size: 12px;
+  color: var(--text);
+}
+
+.taskCompleted {
+  text-decoration: line-through;
+  opacity: 0.85;
+}

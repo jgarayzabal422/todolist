@@ -1,0 +1,42 @@
+.card {
+  background: var(--bg-card);
+  color: var(--text);
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  cursor: grab;
+}
+
+.completed {
+  opacity: 0.85;
+}
+
+.title {
+  font-size: 16px;
+  margin-bottom: 10px;
+  word-break: break-word;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.completeButton {
+  background: var(--bg-surface);
+  color: var(--text);
+}
+
+.deleteButton {
+  background: var(--bg-danger-soft);
+  color: var(--text);
+}
